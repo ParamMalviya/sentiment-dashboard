@@ -6,3 +6,6 @@ class TextInput(BaseModel):
 class SentimentResponse(BaseModel):
     compound_score : float
     label : str
+
+class BatchInput(BaseModel):
+    batch_input : list[str]
